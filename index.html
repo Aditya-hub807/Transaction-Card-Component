@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="./src/output.css">
+
+</head>
+<body class="bg-[#fff1e6]">
+  <main class="flex items-center justify-center flex-col h-screen">
+    <div class="border-0  bg-white px-5 py-5 rounded-4xl w-[340px] shadow-[0_0px_12px_rgba(0,0,0,0.1)]">
+      <h3 class="text-2xl mb-2.5">Transactions</h3>
+
+      <ul class="flex flex-col gap-5">
+        <!-- Netflix -->
+        <li>
+          <input type="checkbox" id="Netflix" class="hidden peer">
+
+          <!-- Summary -->
+
+          <label for="Netflix" class="peer-checked:hidden">
+            <section class="flex items-center justify-between cursor-pointer">
+              <div class="flex items-center justify-center gap-2">
+                <i class="fa-solid fa-file-invoice-dollar text-4xl"></i>
+                <div>
+                  <strong class="text-sm">Netflix</strong>
+                  <p class="text-gray-500 text-sm">Subscription</p>
+                </div>
+              </div>
+              <p class="text-gray-500 text-xl">-$6.99</p>
+            </section>
+          </label>
+
+          <!-- Description -->
+           
+          <section class="max-h-0 opacity-0 overflow-hidden transition-all duration-1000 ease-in-out peer-checked:max-h-[500px] peer-checked:opacity-100">
+            <div>
+              <div class="flex justify-between items-center relative">
+                <i class="fa-solid fa-file-invoice-dollar text-4xl"></i>
+                <label for="Netflix" class="peer-checked:hidden">
+                  <div class=" bg-[#d2cfc9] rounded-full cursor-pointer w-7 h-7 absolute top-0 right-0">
+                  <i class="mx-1.5 mt-2 fa-solid fa-xmark text-sm text-white"></i>
+                </div>
+                </label>
+              </div>
+              <div class="ml-[3%] my-2 flex justify-between">
+                <div>
+                  <strong class="text-xl">Netflix</strong>
+                  <p class="text-[#9e9e9e]">Subscription</p>
+                </div>
+                <p class="text-[#9e9e9e]">-$6.99</p>
+              </div>
+            </div>
+            <hr class="ml-[3%] mb-2 border-b border-dotted border-[#9e9e9e]">
+            <div class="ml-[3%] my-2 text-[#9e9e9e]">
+              <p>#67593</p>
+              <p>September 26</p>
+              <p>12:01 am</p>
+            </div>
+            <hr class="ml-[3%] mb-2 border-b border-dotted border-[#9e9e9e]">
+            <div class="ml-[3%] my-2 text-[#9e9e9e]">
+              <p>Paid Via Credit Card</p>
+              <div class="flex items-center gap-2">
+                <p>XXXX 9342</p>
+                <i class="fa-brands fa-cc-visa text-2xl text-black"></i>
+              </div>
+            </div>
+          </section>
+        </li>
+  
+        <!-- Verizon -->
+        <!-- <li>
+          <section class="flex items-center justify-between">
+            <div class="flex items-center justify-center gap-2">
+              <i class="fa-solid fa-signal text-4xl"></i>
+              <div>
+                <strong class="text-sm">Verizon</strong>
+                <p class="text-gray-500 text-sm">Mobile Recharge</p>
+              </div>
+            </div>
+            <p class="text-gray-500 text-xl">-$4.05</p>
+          </section>
+          
+          <section class="hidden">
+            <div>
+              <div>
+               <i class='bx  bxs-signal-3'></i>
+               <svg  xmlns="http://www.w3.org/2000/svg"   width="24" height="24" fill="currentColor" viewBox="0 0 24 24" > <path d="M3 15h2v5H3zM7 12h2v8H7zM11 9h2v11h-2z"></path>
+                <div>
+                  <input type="checkbox" id="x">
+                  <label for="x">
+                    <i class="fa-solid fa-xmark"></i>
+                  </label>
+                </div>
+              </div>
+              <div>
+                <div>
+                  <strong>Verizon</strong>
+                  <p>Mobile Recharge</p>
+                </div>
+                <p>-$4.05</p>
+              </div>
+            </div>
+            <hr>
+            <div>
+              <p>#67482</p>
+              <p>September 24</p>
+              <p>05:18 pm</p>
+            </div>
+            <hr>
+            <div>
+              <p>Paid Via Credit Card</p>
+              <div>
+                <p>XXXX 2316</p>
+                <i class="fa-brands fa-cc-mastercard"></i>
+              </div>
+            </div>
+          </section>
+        </li> -->
+  
+        <!-- Rive -->
+        <!-- <li>
+          <section class="flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <i class="fa-solid fa-file-invoice-dollar text-4xl"></i>
+              <div>
+                <strong class="text-sm">Rive</strong>
+                <p class="text-gray-500 text-sm">Subscription</p>
+              </div>
+            </div>
+            <p class="text-gray-500 text-xl">-$32.00</p>
+          </section>
+
+          <section class="hidden">
+            <div>
+              <div>
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+                <div>
+                  <input type="checkbox" id="x">
+                  <label for="x">
+                    <i class="fa-solid fa-xmark"></i>
+                  </label>
+                </div>
+              </div>
+              <div>
+                <div>
+                  <Strong>Rive</Strong>
+                  <p>Subscription</p>
+                </div>
+                <p>-$32.00</p>
+              </div>
+            </div>
+            <hr>
+            <div>
+              <p>#54635</p>
+              <p>September 16</p>
+              <p>02:11 pm</p>
+            </div>
+            <hr>
+            <div>
+              <p>Paid Via Credit Card</p>
+              <div>
+                <p>XXXX 9432</p>
+                <i class="fa-brands fa-cc-visa"></i>
+              </div>
+            </div>
+          </section>
+        </li> -->
+  
+        <!-- Figma -->
+        <!-- <li>
+          <section class="flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <i class="fa-solid fa-file-invoice-dollar text-4xl"></i>
+              <div>
+                <strong class="text-sm">Figma</strong>
+                <p class="text-gray-500 text-sm">Subscription</p>
+              </div>
+            </div>
+            <p class="text-gray-500 text-xl">-$15.00</p>
+          </section>
+          
+          <section class="hidden">
+            <div>
+              <div>
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+                <div>
+                  <input type="checkbox" id="x">
+                  <label for="x">
+                    <i class="fa-solid fa-xmark"></i>
+                  </label>
+                </div>
+              </div>
+              <div>
+                <div>
+                  <strong>Figma</strong>
+                  <p>Subscription</p>
+                </div>
+                <p>-$15.00</p>
+              </div>
+            </div>
+            <hr>
+            <div>
+              <p>#52363</p>
+              <p>September 15</p>
+              <p>01:11 am</p>
+            </div>
+            <hr>
+            <div>
+              <p>Paid Via Credit Card</p>
+              <div>
+                <p>XXXX 9432</p>
+                <i class="fa-brands fa-cc-visa"></i>
+              </div>
+            </div>
+          </section>
+        </li> -->
+  
+  
+        <!-- Burger -->
+        <!-- <li>
+          <section class="flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <i class="fa-solid fa-burger text-4xl"></i>
+              <div>
+                <strong class="text-sm">Big Belly Burger</strong>
+                <p class="text-gray-500 text-sm">Resturant</p>
+              </div>
+            </div>
+            <p class="text-gray-500 text-xl">-$12.06</p>
+          </section>
+          
+          <section class="hidden">
+            <div>
+              <div>
+                <i class="fa-solid fa-burger"></i>
+                <div>
+                  <input type="checkbox" id="x">
+                  <label for="x">
+                    <i class="fa-solid fa-xmark"></i>
+                  </label>
+                </div>
+              </div>
+              <div>
+                <div>
+                  <strong>Big Belly Burger</strong>
+                  <p>Resturant</p>
+                </div>
+                <p>-$12.05</p>
+              </div>
+            </div>
+            <hr>
+            <div>
+              <p>#52342</p>
+              <p>September 12</p>
+              <p>09:06 am</p>
+            </div>
+            <hr>
+            <div>
+              <p>Paid Via Credit Card</p>
+              <div>
+                <p>XXXX 2316</p>
+                <i class="fa-brands fa-cc-mastercard"></i>
+              </div>
+            </div>
+          </section>
+        </li> -->
+
+      </ul>
+      <button class="flex justify-center gap-1 border-0 py-2 px-3 active:scale-[0.99] mt-4 mx-auto w-72 bg-gray-300/55 cursor-pointer rounded-xl shadow-[0_0px_6px_rgba(255,255,255,0.55)] hover:shadow-[0_0_7px_rgba(255,255,220,0.30)] font-bold">All Transactions<span><i class="fa-solid fa-arrow-right"></i></span></button>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
